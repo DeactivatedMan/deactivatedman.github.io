@@ -19,6 +19,7 @@
             "github": "https://github.com/DeactivatedMan/mace-glitch-fix-fabric"
         }
     },
+    
     {
         "name": "Cap Pearl Speed",
         "edition": "Paper",
@@ -27,6 +28,16 @@
             "modrinth": "https://modrinth.com/plugin/cap-pearl-speed",
             "curseforge": "https://www.curseforge.com/minecraft/bukkit-plugins/cap-pearl-speed",
             "github": "https://github.com/DeactivatedMan/cap-pearl-speed"
+        }
+    },
+    {
+        "name": "Cap Pearl Speed",
+        "edition": "Fabric",
+        "description": "Caps the speed of ender pearls to prevent pearl cannons from lagging your server",
+        "links": {
+            "modrinth": "https://modrinth.com/plugin/cap-pearl-speed",
+            "curseforge": "https://www.curseforge.com/minecraft/bmc-mods/cap-pearl-speed",
+            "github": "https://github.com/DeactivatedMan/cap-pearl-speed-fabric"
         }
     },
 
