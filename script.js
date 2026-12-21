@@ -65,7 +65,7 @@ function createEditionBadge(edition) {
 const grid = document.getElementById("projects-grid");
 
 async function loadProjects() {
-    const response = await fetch('projects.json?v=1');
+    const response = await fetch('projects.json?v=2');
     const projects = await response.json();
     console.log(projects)
     
